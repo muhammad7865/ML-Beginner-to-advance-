@@ -1,0 +1,10 @@
+[project]
+name = "revision-group"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "jupyterlab>=4.6.7",
+    "notebook>=7.6.6",
+]
